@@ -24,6 +24,9 @@ const input =
 const message =
   document.getElementById("message");
 
+const overlay =
+  document.querySelector(".overlay");
+
 /*
 =========================
 CURRENT SLIDE
@@ -126,7 +129,7 @@ function checkPin(){
 
   const pin = input.value;
 
-  // PLAY MUSIC AFTER USER INTERACTION
+  // START MUSIC AFTER USER INTERACTION
   music.play();
 
   if(pin === correctPin){
@@ -144,6 +147,20 @@ function checkPin(){
 
     message.innerHTML =
       "✅ ACCESS GRANTED";
+
+    // CINEMATIC FADE OUT
+    setTimeout(() => {
+
+      overlay.style.opacity = "0";
+
+      setTimeout(() => {
+
+        overlay.style.display =
+          "none";
+
+      }, 1000);
+
+    }, 500);
 
   }
 
