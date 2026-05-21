@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="el">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Secret Gallery</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- MUSIC -->
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- GALLERY -->
+  <div class="gallery">
+
+    <img
+      src="photo1.jpg"
+      class="slide active"
+    >
+
+    <img
+      src="photo2.jpg"
+      class="slide"
+    >
+
+    <img
+      src="photo3.jpg"
+      class="slide"
+    >
+
+  </div>
+
+  <!-- OVERLAY -->
+  <div class="overlay">
+
+    <div class="login-box">
+
+      <h1>🔒 PRIVATE ACCESS</h1>
+
+      <p>
+        Enter the correct PIN
+      </p>
+
+      <input
+        type="password"
+        id="pinInput"
+        placeholder="Enter PIN"
+      >
+
+      <button onclick="checkPin()">
+        ENTER
+      </button>
+
+      <p id="message"></p>
+
+    </div>
+
+  </div>
+
+  <!-- LEFT ARROW -->
+  <button
+    class="arrow left"
+    onclick="prevSlide()"
+  >
+    ❮
+  </button>
+
+  <!-- RIGHT ARROW -->
+  <button
+    class="arrow right"
+    onclick="nextSlide()"
+  >
+    ❯
+  </button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
